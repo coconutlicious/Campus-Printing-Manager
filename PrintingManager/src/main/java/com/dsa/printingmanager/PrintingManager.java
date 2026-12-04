@@ -1,12 +1,8 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- */
-
 package com.dsa.printingmanager;
 
 /**
  *
- * @author LEGION
+ * @author ALYSA, HAYYUL, TENGKU
  */
 public class PrintingManager {
 
