@@ -2,14 +2,18 @@ package com.dsa.printingmanager;
 
 public class PrinterList {
 
+    // Reference to the first printer node
     private PrinterNode head = null;
 
+    // Insert printer at the end of the linked list
     public boolean insertPrinter(PrinterNode printer) {
 
+        // Validate printer node
         if (printer == null || printer.next != null) {
             return false;
         }
 
+        // Validate printer information
         if (printer.printerID == null || printer.printerID.trim().isEmpty()
                 || printer.printerName == null || printer.printerName.trim().isEmpty()
                 || printer.location == null || printer.location.trim().isEmpty()
@@ -17,14 +21,17 @@ public class PrinterList {
             return false;
         }
 
+        // Check duplicate printerID
         if (searchPrinter(printer.printerID) != null) {
             return false;
         }
 
+        // Insert into an empty linked list
         if (head == null) {
             head = printer;
         } else {
 
+            // Traverse to the last node
             PrinterNode current = head;
 
             while (current.next != null) {
@@ -37,6 +44,7 @@ public class PrinterList {
         return true;
     }
 
+    // Search printer using linear search
     public PrinterNode searchPrinter(String printerID) {
 
         PrinterNode current = head;
@@ -53,6 +61,7 @@ public class PrinterList {
         return null;
     }
 
+    // Display all printers
     public void displayPrinters() {
 
         if (head == null) {
