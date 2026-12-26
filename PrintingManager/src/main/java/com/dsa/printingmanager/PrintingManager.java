@@ -30,11 +30,11 @@ public class PrintingManager {
             System.out.println("==============================================");
             System.out.println(" 1. Student Management");
             System.out.println(" 2. Printer Management");
-            System.out.println(" 3. Submit Print Job            (Enqueue)");
-            System.out.println(" 4. Process Next Print Job      (Dequeue + Push)");
+            System.out.println(" 3. Submit Print Job)");
+            System.out.println(" 4. Process Next Print Job");
             System.out.println(" 5. View Print Queue");
-            System.out.println(" 6. View Print History          (Stack)");
-            System.out.println(" 7. Reprint Last Job            (Pop)");
+            System.out.println(" 6. View Print History");
+            System.out.println(" 7. Reprint Last Job");
             System.out.println(" 8. Search");
             System.out.println(" 9. Sort Print Jobs");
             System.out.println(" 0. Exit");
