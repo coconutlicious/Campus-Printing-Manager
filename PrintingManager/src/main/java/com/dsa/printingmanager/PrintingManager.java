@@ -30,7 +30,7 @@ public class PrintingManager {
             System.out.println("==============================================");
             System.out.println(" 1. Student Management");
             System.out.println(" 2. Printer Management");
-            System.out.println(" 3. Submit Print Job)");
+            System.out.println(" 3. Submit Print Job");
             System.out.println(" 4. Process Next Print Job");
             System.out.println(" 5. View Print Queue");
             System.out.println(" 6. View Print History");
